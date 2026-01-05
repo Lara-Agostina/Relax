@@ -1,0 +1,60 @@
+body {
+    background-color: #e0f7fa; /* Azul muy claro */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    color: #006064;
+}
+
+.container {
+    text-align: center;
+}
+
+.outer-circle {
+    width: 300px;
+    height: 300px;
+    border: 2px dashed #b2ebf2;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px auto;
+}
+
+.inner-circle {
+    width: 100px;
+    height: 100px;
+    background: radial-gradient(circle, #4db6ac, #00897b);
+    border-radius: 50%;
+    transition: all 4s ease-in-out; /* Controla la velocidad */
+    box-shadow: 0 0 20px rgba(0, 137, 123, 0.4);
+}
+
+/* Clases para los estados */
+.expandir {
+    transform: scale(2.5);
+}
+
+.contraer {
+    transform: scale(1);
+}
+
+.btn-circular {
+    margin-top: 30px;
+    background: white;
+    border: none;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 24px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+}
+
+.btn-circular:hover {
+    transform: scale(1.1);
+}
